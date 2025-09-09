@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100dvh;
+    font-family: "Life Savers", serif;
+    overflow: hidden;
+}
+
+main {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.header-linktree {
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+section a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    border: 1px solid black;
+    width: 300px;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    color: black;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: white;
+    border-top: 1px solid #000;
+    font-size: 18px;
+}
+
+.copyright {
+    font-size: 14px;
+}
+
+.location {
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
